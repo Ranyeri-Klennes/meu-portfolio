@@ -7,9 +7,10 @@ type ProjectCardProps = {
   repo: GitHubRepo;
   set: number;
   idx: number;
+  onClick?: () => void;
 };
 
-export const ProjectCard = ({ repo, set, idx }: ProjectCardProps) => {
+export const ProjectCard = ({ repo, set, idx, onClick }: ProjectCardProps) => {
   const lang = repo.language ?? 'default';
   const colors = langColor[lang] ?? langColor.default;
   const imageList = repo.images && repo.images.length > 0 ? repo.images : (repo.image ? [repo.image] : []);
@@ -26,6 +27,7 @@ export const ProjectCard = ({ repo, set, idx }: ProjectCardProps) => {
   return (
     <div 
       key={`${set}-${idx}`} 
+      onClick={onClick}
       className="w-[290px] sm:w-[330px] h-[350px] sm:h-[380px] mx-3 sm:mx-4 group relative glass-card dark:bg-slate-900/90 dark:border dark:border-slate-800 rounded-[24px] sm:rounded-[28px] overflow-hidden shadow-md hover:shadow-2xl hover:border-blue-500/40 dark:hover:border-blue-500/50 hover:-translate-y-1.5 transition-all duration-400 shrink-0 flex flex-col will-change-transform cursor-pointer"
     >
       {/* Thumbnail */}

@@ -21,10 +21,10 @@ export const ProfessionalHistory = () => (
         <h3 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">Analista de Sistemas Pleno</h3>
         <p className="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-3">Fade-UFPE · Tempo integral · Recife, PE — No local</p>
         <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Atuo no TI da Fade-UFPE como Analista de Sistemas Pleno, resolvendo demandas e desenvolvendo soluções para os diferentes setores da instituição. Minha atuação vai além de uma área específica: mapeio regras de negócio e processos técnicos de departamentos como Recursos Humanos (RH) e Departamento Pessoal (DP), além do setor de Projetos — que engloba compras, licitações e a operação da fundação de apoio à UFPE. Desenvolvo novas aplicações e sistemas corporativos, desenho arquiteturas de software, crio automações de processos operacionais e construo integrações entre sistemas internos e externos.
+          Atuo no TI da Fade-UFPE como Analista de Sistemas Pleno, desenvolvendo soluções e atendendo às demandas de vários setores da instituição. Mapeio regras de negócio e fluxos de trabalho de múltiplos departamentos, desenvolvendo novas aplicações e sistemas corporativos, desenhando arquiteturas de software, criando automações de processos operacionais e construindo integrações entre sistemas internos e externos.
         </p>
         <div className="flex flex-wrap gap-1.5 mt-3.5">
-          {['TI Fade-UFPE', 'Projetos, Compras & Licitações', 'RH & DP', 'Automações de Processos', 'Criação de Sistemas', 'Integrações', '.NET / C#', 'APIs RESTful'].map((tag) => (
+          {['TI Fade-UFPE', 'Vários Setores', 'Automações de Processos', 'Criação de Sistemas', 'Integrações', '.NET / C#', 'APIs RESTful'].map((tag) => (
             <span key={tag} className="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-white/90 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-blue-200/50 dark:border-blue-800/40 shadow-xs">
               {tag}
             </span>
